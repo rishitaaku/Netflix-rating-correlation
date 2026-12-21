@@ -1,9 +1,11 @@
-# Netflix Rating Correlation Analysis
+# Netflix Rating Correlation
 
-An R project examining how **genre** and **cast size** relate to Netflix audience ratings.
+An R project that cleans Netflix movie/show data and checks two things:
+1. Do certain **genres** get higher average ratings?
+2. Does having a larger **cast** relate to higher or lower ratings?
 
-## Project Structure
-- `data/raw/` – Original dataset (`n_movies.csv`)
-- `data/processed/` – Cleaned data (`netflix_clean.csv`) and summary (`genre_analysis.csv`)
-- `scripts/` – R analysis script (`netflix_correlation.R`)
-- `outputs/plots/` – Generated charts (`genre_average_ratings.png`, `star_count_vs_rating.png`)
+## Files
+- `data/raw/n_movies.csv` – Original Netflix dataset
+- `data/processed/` – Cleaned data and genre averages
+- `scripts/netflix_correlation.R` – Code that cleans data and makes charts
+- `outputs/plots/` – The two saved result charts (`.png`)
