@@ -9,3 +9,4 @@ An R project that cleans Netflix movie/show data and checks two things:
 - `data/processed/` – Cleaned data and genre averages
 - `scripts/netflix_correlation.R` – Code that cleans data and makes charts
 - `outputs/plots/` – The two saved result charts (`.png`)
+- `docs/report.pdf` – Full correlation analysis report
